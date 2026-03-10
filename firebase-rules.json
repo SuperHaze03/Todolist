@@ -1,0 +1,9 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": true,
+    "tasks": {
+      ".indexOn": ["deadline", "status", "autoDeleteAt"]
+    }
+  }
+}
